@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BONYA 2025</title>
+  <link rel="icon" href="img/Inicio/ICONO.png" type="image/x-icon">
+
+  <!-- Fuente moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background-color: #C0DDFB;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    h1 {
+      color: #ef1616;
+      text-align: center;
+      margin: 20px 10px;
+      font-size: 2rem;
+    }
+
+    p {
+      font-size: 16px;
+      text-align: center;
+      margin: 10px 0;
+    }
+
+    /* Menú */
+    .menu {
+      background-color: #5e20d1;
+      padding: 12px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .menu ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .menu ul li {
+      display: inline;
+      margin: 0 20px;
+    }
+
+    .menu ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    .menu ul li a:hover {
+      color: #0000FF;
+    }
+
+    /* Banners */
+    .slideshow-container {
+      max-width: 50%;
+      position: relative;
+      margin: 20px auto;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    .slides {
+      display: none;
+      width: 100%;
+    }
+
+    .slides.active {
+      display: block;
+      animation: fade 1s;
+    }
+
+    @keyframes fade {
+      from { opacity: 0.4 }
+      to { opacity: 1 }
+    }
+
+    /* Galería */
+    .gallery-container {
+      max-width: 80%;
+      margin: 30px auto;
+      text-align: center;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .gallery {
+      display: none;
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      object-fit: contain;
+    }
+
+    .gallery.active {
+      display: block;
+    }
+
+    video.gallery {
+      width: 100%;
+      height: auto;
+    }
+
+    /* Botones */
+    .gallery-buttons {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .gallery-buttons button {
+      cursor: pointer;
+      padding: 8px 16px;
+      margin: 5px;
+      border: none;
+      border-radius: 20px;
+      background: #666;
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .gallery-buttons button:hover {
+      background: #0000FF;
+      transform: scale(1.05);
+    }
+
+    .gallery-buttons button.active {
+      background: #ef1616;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 30px 10px;
+      margin-top: 40px;
+    }
+
+    .social-icons a img {
+      margin: 0 10px;
+      transition: transform 0.3s;
+    }
+
+    .social-icons a img:hover {
+      transform: scale(1.2);
+    }
+
+    footer a {
+      color: #ff9800;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      h1 { font-size: 1.5rem; }
+      .menu ul li { display: block; margin: 10px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Título -->
+  <h1></h1>
+
+  <!-- Slideshow -->
+  <div class="slideshow-container" id="banner-slideshow"> 
+    <img src="img/Banner/BANNER1.jpg" class="slides active" alt="Banner 1">
+    <img src="img/Banner/BANNER2.jpg" class="slides" alt="Banner 2">
+    <img src="img/Banner/BANNER3.jpg" class="slides" alt="Banner 3">
+    <img src="img/Banner/BANNER4.jpg" class="slides" alt="Banner 4">
+  </div>
+
+  <!-- Menú -->
+  <div class="menu">
+    <ul>
+      <li><a href="INDEX.HTML">Inicio</a></li>
+      <li><a href="BONYA.html">BONYA</a></li>
+      <li><a href="imagen corporativa.HTML">Imagen Corporativa</a></li>
+      <li><a href="contenido.HTML">Contenido</a></li>
+      <li><a href="nosotros.HTML">Nosotros</a></li>
+    </ul>
+  </div>
+
+<!-- Contenedor de juegos, video e imágenes -->
+<div class="gallery-container">
+
+  <!-- Contenido 1: Juego Genially principal -->
+  <div class="gallery active" style="width: 100%;">
+    <div style="position: relative; padding-bottom: 56.25%; height: 0;">
+      <iframe title="Juego Bonya" frameborder="0" width="1200" height="675"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+        src="https://view.genially.com/69051cbb1c6f5e70868afc1c"
+        allowscriptaccess="always" allowfullscreen="true" scrolling="yes" allownetworking="all">
+      </iframe>
+    </div>
+  </div>
+
+  <!-- Contenido 2: Video -->
+  <video class="gallery" controls>
+    <source src="img/Contenidos/Video.mp4" type="video/mp4">
+    Tu navegador no soporta video HTML5.
+  </video>
+
+  <!-- Contenido 3: Imagen -->
+  <img src="img/Contenidos/info cont.jpg" width="40%" class="gallery" alt="Imagen 3">
+
+  <!-- Contenido 4: Segundo juego (Educaplay - sopa de letras) -->
+  <div class="gallery" style="width: 70%;">
+    <div style="position: relative; padding-bottom: 87%; height: 0;">
+      <iframe allow="fullscreen; autoplay;" allowfullscreen frameborder="0"
+        src="https://es.educaplay.com/juego/26471146-sopa_de_letras.html"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+      </iframe>
+    </div>
+  </div>
+
+  <!-- Contenido 5: Tercer juego (Educaplay - juego interactivo) -->
+  <div class="gallery" style="width: 70%;">
+    <div style="position: relative; padding-bottom: 87%; height: 0;">
+      <iframe allow="fullscreen; autoplay;" allowfullscreen frameborder="0"
+        src="https://es.educaplay.com/juego/26470950-juego_interactivo.html"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+      </iframe>
+    </div>
+  </div>
+  <img src="img/Contenidos/solucion-tecno.jpg" class="gallery" alt="imagen 6">
+</div>
+
+<!-- Botones -->
+<div class="gallery-buttons">
+  <button onclick="mostrarImagen(0)">Juego BonYa</button>
+  <button onclick="mostrarImagen(1)">Video</button>
+  <button onclick="mostrarImagen(2)">Infografia</button>
+  <button onclick="mostrarImagen(3)">Sopa de Letras</button>
+  <button onclick="mostrarImagen(4)">Si o No</button>
+  <button onclick="mostrarImagen(5)">Solucion Tecnologica</button>
+</div>
+
+<script>
+
+  function mostrarImagen(n) {
+    galleryElements.forEach(el => {
+      el.classList.remove("active");
+
+      // 🔇 Si hay video, se pausa y reinicia al cambiar
+      if (el.tagName === "VIDEO") {
+        el.pause();
+        el.currentTime = 0;
+      }
+
+      // 🔁 Si hay iframes (juegos), los recarga al ocultarse para reiniciar
+      const iframe = el.querySelector && el.querySelector("iframe");
+      if (iframe && el.classList.contains("active") === false) {
+        iframe.src = iframe.src;
+      }
+    });
+
+    galleryBtns.forEach(btn => btn.classList.remove("active"));
+    galleryElements[n].classList.add("active");
+    galleryBtns[n].classList.add("active");
+  }
+
+  // Activa el primer botón (Juego 1)
+  galleryBtns[0].classList.add("active");
+</script>
+
+<script>
+
+  function mostrarImagen(n) {
+    galleryElements.forEach(el => {
+      el.classList.remove("active");
+
+      // 🔇 Si hay video, se pausa y reinicia al cambiar
+      if (el.tagName === "VIDEO") {
+        el.pause();
+        el.currentTime = 0;
+      }
+
+      // 🔁 Si hay iframes (juegos), los recarga al ocultarse para reiniciar
+      const iframe = el.querySelector && el.querySelector("iframe");
+      if (iframe && el.classList.contains("active") === false) {
+        iframe.src = iframe.src;
+      }
+    });
+
+    galleryBtns.forEach(btn => btn.classList.remove("active"));
+    galleryElements[n].classList.add("active");
+    galleryBtns[n].classList.add("active");
+  }
+
+  // Activa el primer botón (Juego 1)
+  galleryBtns[0].classList.add("active");
+</script>
+
+<script>
+
+  function mostrarImagen(n) {
+    galleryElements.forEach(el => {
+      el.classList.remove("active");
+      if (el.tagName === "VIDEO") {
+        el.pause(); // 🔇 pausa el video
+        el.currentTime = 0; // 🔁 reinicia el video
+      }
+    });
+
+    galleryBtns.forEach(btn => btn.classList.remove("active"));
+
+    galleryElements[n].classList.add("active");
+    galleryBtns[n].classList.add("active");
+  }
+
+  // Activa el primer botón al cargar (Juego)
+  galleryBtns[0].classList.add("active");
+</script>
+
+  <!-- Script -->
+  <script>
+    // Slideshow automático
+    function iniciarSlideshow(containerId, intervalo) {
+      let slideIndex = 0;
+      const slides = document.querySelectorAll(`#${containerId} .slides`);
+
+      function showSlides() {
+        slides.forEach(slide => slide.style.display = "none");
+        slideIndex++;
+        if (slideIndex > slides.length) slideIndex = 1;
+        slides[slideIndex - 1].style.display = "block";
+        setTimeout(showSlides, intervalo);
+      }
+
+      showSlides();
+    }
+    iniciarSlideshow("banner-slideshow", 3000);
+
+    // Galería manual
+    const galleryElements = document.querySelectorAll(".gallery");
+    const galleryBtns = document.querySelectorAll(".gallery-buttons button");
+
+    function mostrarImagen(n) {
+      galleryElements.forEach(el => el.classList.remove("active"));
+      galleryBtns.forEach(btn => btn.classList.remove("active"));
+
+      galleryElements[n].classList.add("active");
+      galleryBtns[n].classList.add("active");
+    }
+
+    galleryBtns[0].classList.add("active");
+  </script>
+
+  <!-- Footer -->
+  <footer>
+    <p>Conoce más de nosotros... ¡Visita nuestras Redes Sociales!</p>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/?locale=es_LA"><img src="img/Inicio/facebook.png" width="50" height="50" alt="Facebook"></a>
+      <a href="https://www.instagram.com/"><img src="img/Inicio/instagram.png" width="50" height="50" alt="Instagram"></a>
+    </div>
+    <br>
+    <p>&copy; 2025 Mi Página WEB - Sitio Web. Todos los derechos reservados. |
+      <a href="https://www.mintic.gov.co/portal/inicio/Secciones-auxiliares/Politicas/2627:Politicas-de-Privacidad-y-Condiciones-de-Uso">Política de Privacidad</a> |
+      <a href="https://www.sic.gov.co/politica-privacidad">Términos y Condiciones</a>
+    </p>
+  </footer>
+</body>
+</html>
